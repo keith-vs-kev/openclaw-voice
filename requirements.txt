@@ -1,0 +1,5 @@
+pipecat-ai[webrtc,whisper,silero,runner]
+python-dotenv
+openai
+httpx
+av
